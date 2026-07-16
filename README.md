@@ -92,7 +92,7 @@ La implementacion permitio comprender la comunicacion asincrona entre frontend y
 - Guias de laboratorio proporcionadas por la profesora
 
 ## Informacion del Estudiante
-- Integrante: Gabriel Ah Chu
+- Integrante: Gabriel Ah Chu, Idianeth Hanna
 - Correo: gabriel.ahchu@utp.ac.pa
 - Curso: Desarrollo de Software 7
 - Profesora: Irina Fong
